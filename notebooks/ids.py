@@ -18,3 +18,4 @@ df[' Label'].value_counts().plot(kind='bar', color='steelblue')
 plt.title("Distribution des types de trafic")
 plt.tight_layout()
 plt.show()
+

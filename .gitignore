@@ -1,11 +1,15 @@
-ids_env/
-venv/
-env/
-
-*.pkl
-data/*.pkl
-
-__pycache__/
-.ipynb_checkpoints/
-data/*.csv
+# ── Données massives ──────────────────────────────────────
+data/
 *.csv
+*.pcap
+*.pcap_ISCX.csv
+
+# ── Modèles sauvegardés (optionnel) ──────────────────────
+models/*.pkl
+
+# ── Outputs ──────────────────────────────────────────────
+outputs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+ids_env/
